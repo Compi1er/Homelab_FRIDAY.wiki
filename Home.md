@@ -1,5 +1,5 @@
 Welcome to the Homelab_FRIDAY wiki!
 
 ```
-Tesing the Wiki Page
+Testing the Wiki Page
 ```
