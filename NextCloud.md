@@ -16,6 +16,9 @@ _**!! NOTE !! Set the dataset preset drop-down on all except for postgresdata to
         * userdata
         * postgresdata
 
+<img width="322" alt="image" src="https://github.com/user-attachments/assets/7ec15ea6-3ac4-4cf4-be6d-a5e4394d9cfb" />
+
+
 * Next edit the permissions for the datasets so that Nextcloud will be able to access the file structure properly. It will not be able to use root
     1. Datasets > Applications > Permissions > Edit
     2. Change the ACL Editor 'Owner' and 'Group' to **www-data**
@@ -23,6 +26,9 @@ _**!! NOTE !! Set the dataset preset drop-down on all except for postgresdata to
     4. Under the ACL, change the **Group@ - www-data permissions** to full control
     5. Select **Apply Permissions Recursively** and **Apply Permissions to Child Datasets** tick boxes
     6. Select **Save Access Control List**
+
+<img width="395" alt="image" src="https://github.com/user-attachments/assets/793c1511-1345-447c-9245-8fbe945ce78e" />
+
 
 * Finalize permissions to allow access to the datasets through the pool
     1. System > Shell
@@ -64,7 +70,10 @@ _**!! NOTE !! Set the dataset preset drop-down on all except for postgresdata to
 
         `nano config.php`
 
-    5. Under **trusted_domains** change the **local host** to the ip of the TrueNAS server for local access and add a domain url for remote/public access in another line.
+    5. Under **trusted_domains** change the **local host** to the ip of the TrueNAS server for local access (in my case the 10.69.69.69) and add a domain url for remote/public access in another line.
+
+        <img width="202" alt="image" src="https://github.com/user-attachments/assets/7a3130bc-d403-4a38-bb5a-963405fdd8ba" />
+
     6. Save the file (CTRL+X , Y , Enter)
 
 * Go to the WebI for Nextcloud and login with the username and password that was configured earlier
