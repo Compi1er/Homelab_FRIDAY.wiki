@@ -1,7 +1,5 @@
-NextCloud Setup
+## NextCloud Setup
 
-
-Resources:
 
 
 * Create the Datasets under a pool(s) of your choice.
@@ -77,3 +75,11 @@ _**!! NOTE !! Set the dataset preset drop-down on all except for postgresdata to
     6. Save the file (CTRL+X , Y , Enter)
 
 * Go to the WebI for Nextcloud and login with the username and password that was configured earlier
+
+
+
+Resources:
+
+Koroma Tech Video Guide: https://www.youtube.com/watch?v=1rpeKWGoMRY
+
+Nextcloud Documentation: https://docs.nextcloud.com/server/latest/admin_manual/contents.html#
