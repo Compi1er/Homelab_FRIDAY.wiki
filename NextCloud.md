@@ -17,9 +17,9 @@ _**!! NOTE !! Set the dataset preset drop-down on all except for postgresdata to
 <img width="322" alt="image" src="https://github.com/user-attachments/assets/7ec15ea6-3ac4-4cf4-be6d-a5e4394d9cfb" />
 
 
-* Next edit the permissions for the datasets so that Nextcloud will be able to access the file structure properly. It will not be able to use root
+* Next edit the permissions for the **nextcloud** dataset so that Nextcloud will be able to access the file structure properly. It will not be able to use root
     1. Datasets > Applications > Permissions > Edit
-    2. Change the ACL Editor 'Owner' and 'Group' to **www-data**
+    2. Change the ACL Editor 'Owner' and 'Owner Group' to **www-data**
     3. Select Apply on both the **Apply Owner** and **Apply Group** tick boxes
     4. Under the ACL, change the **Group@ - www-data permissions** to full control
     5. Select **Apply Permissions Recursively** and **Apply Permissions to Child Datasets** tick boxes
